@@ -11,6 +11,10 @@ local function has_class(el, cls)
   for _, v in ipairs(el.classes or {}) do if v == cls then return true end end
   return false
 end
+-- Published articles with an active public discussion repository.
+local discussion_by_id = {
+  ["SIP-000001"] = "https://github.com/science-in-perspective/SIP-000001/issues"
+}
 function Pandoc(doc)
   if not doc.meta["publication-id"] then return doc end
   local has_head = false
@@ -90,8 +94,27 @@ function Pandoc(doc)
   end})
   local nav='<details class="reading-toc" id="reading-toc" open><summary>'..(es and "En este artículo" or "In this article")..'</summary><nav aria-label="'..(es and "Contenido del ensayo" or "Essay contents")..'">'..table.concat(toc)..'</nav></details>'
   if editorial and #toc==0 then nav="" end
+  local discussion_url=discussion_by_id[text(meta["publication-id"])]
+  local discussion=""
+  if FORMAT:match("html") and discussion_url and meta.draft~=true then
+    local label=es and "Discusión pública" or "Public discussion"
+    local accessible=es and "Discusión pública en GitHub" or "Public discussion on GitHub"
+    if es and text(meta["translated-title"])~="" then
+      label='<span lang="es">Discusión pública</span><span class="sip-discussion-separator" aria-hidden="true"> / </span><span lang="en">Public discussion</span>'
+      accessible="Discusión pública en GitHub / Public discussion on GitHub"
+    else
+      label=escape(label)
+    end
+    local icon='<span class="sip-discussion-icon" aria-hidden="true"><img src="/assets/icons/brands/github.svg" width="26" height="26" alt=""></span>'
+    local arrow='<svg class="sip-discussion-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    discussion='<div class="sip-discussion"><a href="'..escape(discussion_url)..'" target="_blank" rel="noopener noreferrer" aria-label="'..escape(accessible)..'">'..icon..'<span class="sip-discussion-text">'..label..'</span>'..arrow..'</a></div>'
+  end
   return doc:walk({Div=function(el)
     if has_class(el,"sip-metadata-head") then return pandoc.RawBlock("html",head) end
     if has_class(el,"sip-metadata-toc") then return pandoc.RawBlock("html",nav) end
+    if discussion~="" and has_class(el,"reading-body") then
+      el.content:insert(pandoc.RawBlock("html",discussion))
+      return el
+    end
   end})
 end
