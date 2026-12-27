@@ -13,7 +13,7 @@ anchor-sections: false
 # Privacy [Policy]{.sip-signature}
 
 ::: {.policy-date}
-Last revised: December 24, 2026
+Last revised: December 27, 2026
 :::
 
 ::: {.policy-lead}
@@ -35,6 +35,16 @@ The website uses local browser storage for functional preferences, including the
 ## Correspondence
 
 Correspondence is currently received through the editor’s institutional email account. Personal information voluntarily provided through correspondence is used to respond to inquiries and, where necessary, maintain relevant editorial records. It is not used for commercial purposes.
+
+## Public discussion and peer review
+
+Participation in public discussions and open peer review takes place through public GitHub repositories. A GitHub account is required to contribute, but not to read public discussions.
+
+Contributions, usernames and voluntarily disclosed identities are publicly accessible and may be indexed or reproduced by third parties.
+
+Participants should not disclose confidential information or personal data belonging to others without their consent. Reviewer identities and signed reports are published with prior consent.
+
+Participation is subject to the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement){target="_blank" rel="noopener noreferrer"}. Confidential correspondence may be sent directly to the editor.
 
 ## External resources
 

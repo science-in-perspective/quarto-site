@@ -13,7 +13,7 @@ anchor-sections: false
 # Editorial [Policy]{.sip-signature}
 
 ::: {.policy-date}
-Last revised: December 24, 2026
+Last revised: December 27, 2026
 :::
 
 ## Scientific integrity
@@ -35,6 +35,29 @@ Science in Perspective publishes articles by its editor and welcomes contributio
 All contributions are subject to editorial assessment before publication and must comply with this editorial policy. Authors retain copyright and agree to publish their original contributions under the CC BY-SA 4.0 license.
 
 Proposals are welcome in English or Spanish. To propose an article, send a brief outline of your idea to [contreras.flavio@tec.mx](mailto:contreras.flavio@tec.mx).
+
+## Public discussion and open peer review
+
+Public discussion is encouraged through article-specific GitHub repositories, where readers may raise questions, challenge interpretations and propose corrections in accordance with our [Code of Conduct](https://github.com/science-in-perspective/.github/blob/main/CODE_OF_CONDUCT.md){target="_blank" rel="noopener noreferrer"}. Public discussion does not constitute peer review but contributes to the critical examination and improvement of published work.
+
+Formal peer review may be undertaken for selected non-editorial articles. Reviewers are selected according to their expertise and independence and are expected to disclose relevant conflicts of interest.
+
+The assessment considers:
+
+- The intellectual contribution and its relevance.
+- The accuracy, clarity and coherence of the arguments.
+- The adequacy of the supporting evidence.
+- The balanced assessment of previous work.
+
+These criteria are applied in proportion to the nature and scope of each contribution.
+
+Articles are designated **Open peer reviewed** only after independent specialist assessment and completion of the editorial review process. Reviewer identities, signed reports, authors' responses and editorial decisions are made publicly available, with prior consent from reviewers and identification of the version reviewed.
+
+When the editor is an author of an article or has a relevant conflict of interest, the decision to designate the article as **Open peer reviewed** must be made by an independent person with appropriate scientific expertise and no relevant conflicts of interest.
+
+All other articles are designated **Not peer reviewed**. Editorials are not subject to peer review but remain open to public discussion.
+
+Substantive corrections arising from these discussions are documented and linked to the corresponding public record.
 
 ## Corrections and transparency
 
