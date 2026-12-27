@@ -41,8 +41,12 @@ website:
     right:
       - icon: github
         href: https://github.com/science-in-perspective
+        target: "_blank"
+        rel: "noopener noreferrer"
       - icon: bluesky
         href: https://bsky.app/profile/scienceinperspective.org
+        target: "_blank"
+        rel: "noopener noreferrer"
 
 format:
   html:
