@@ -53,7 +53,7 @@ function Pandoc(doc)
     local planned=text(meta["planned-publication-date"])
     local isplanned=date=="" and planned~=""
     if isplanned then date=planned end
-    if doi~="" then archive=archive..'<a href="https://doi.org/'..escape(doi)..'">DOI: '..escape(doi)..'</a> ' end
+    if doi~="" then archive=archive..'<a href="https://doi.org/'..escape(doi)..'" target="_blank" rel="noopener noreferrer">DOI: '..escape(doi)..'</a> ' end
     if date~="" then
       local date_label=isplanned and (es and "Publicación prevista: " or "Planned publication: ") or (es and "Publicado: " or "Published: ")
       archive=archive..'<span>'..date_label..'<time datetime="'..escape(date)..'">'..escape(date)..'</time></span> '
@@ -61,7 +61,7 @@ function Pandoc(doc)
     if text(meta["translated-title"])~="" then
       archive=archive..'<a href="#english-version" lang="en">Read in English</a> '
     end
-    archive='<div class="sip-editorial-archive">'..archive..'<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>'
+    archive='<div class="sip-editorial-archive">'..archive..'<a rel="license noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div>'
   end
   local head=cover..[[
 <div class="reading-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
