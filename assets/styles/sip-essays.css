@@ -416,3 +416,79 @@ body:has(#sip-essays-root .essay-reading) #quarto-appendix > #quarto-reuse,
 body:has(#sip-essays-root .essay-reading) #quarto-appendix:has(> #quarto-reuse:only-child) {
   display: none;
 }
+
+/* Public article discussion — website only, not the archival PDF. */
+#sip-essays-root .sip-discussion{
+  margin-block-start:36px;
+}
+#sip-essays-root .sip-discussion a{
+  display:grid;
+  grid-template-columns:48px minmax(0,1fr) 26px;
+  gap:16px;
+  align-items:center;
+  padding:16px 20px;
+  background:#E8E9EC;
+  color:var(--sip-fg);
+  text-decoration:none;
+  border:1px solid var(--sip-border);
+  border-radius:4px;
+  transition:border-color .16s;
+}
+body.quarto-dark #sip-essays-root .sip-discussion a{
+  background:#2C2F34;
+}
+#sip-essays-root .reading-body .sip-discussion a:hover{
+  border-color:#5EE6A8;
+  text-decoration:none;
+}
+#sip-essays-root .sip-discussion-icon{
+  width:48px;
+  height:48px;
+  display:grid;
+  place-items:center;
+  background:#5EE6A8;
+  border-radius:2px;
+}
+#sip-essays-root .sip-discussion-icon img{
+  display:block;
+  width:26px;
+  height:26px;
+}
+#sip-essays-root .sip-discussion-text{
+  min-width:0;
+  font-size:17px;
+  font-weight:650;
+  letter-spacing:-.025em;
+  line-height:1.4;
+}
+#sip-essays-root .sip-discussion-separator{
+  color:var(--sip-secondary);
+  font-weight:400;
+}
+#sip-essays-root .sip-discussion-arrow{
+  width:23px;
+  height:23px;
+  justify-self:end;
+  color:var(--sip-fg);
+  stroke:currentColor;
+  stroke-width:1.7;
+  fill:none;
+}
+@container(max-width:480px){
+  #sip-essays-root .sip-discussion{margin-block-start:28px}
+  #sip-essays-root .sip-discussion a{
+    padding:12px;
+    grid-template-columns:40px minmax(0,1fr) 19px;
+    gap:12px;
+  }
+  #sip-essays-root .sip-discussion-icon{width:40px;height:40px}
+  #sip-essays-root .sip-discussion-icon img{width:23px;height:23px}
+  #sip-essays-root .sip-discussion-text{font-size:clamp(12px,3.45cqw,14px)}
+  #sip-essays-root .sip-discussion-arrow{width:19px;height:19px}
+}
+@media(prefers-reduced-motion:reduce){
+  #sip-essays-root .sip-discussion a{transition:none}
+}
+@media print{
+  #sip-essays-root .sip-discussion{display:none!important}
+}

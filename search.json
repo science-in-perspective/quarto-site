@@ -28,6 +28,13 @@
     "text": "Contributions\nScience in Perspective publishes articles by its editor and welcomes contributions from invited authors and proposals accepted by the editor. Neither an invitation nor the acceptance of a proposal guarantees publication.\nAll contributions are subject to editorial assessment before publication and must comply with this editorial policy. Authors retain copyright and agree to publish their original contributions under the CC BY-SA 4.0 license.\nProposals are welcome in English or Spanish. To propose an article, send a brief outline of your idea to contreras.flavio@tec.mx."
   },
   {
+    "objectID": "editorial-policy.html#public-discussion-and-open-peer-review",
+    "href": "editorial-policy.html#public-discussion-and-open-peer-review",
+    "title": "Editorial Policy",
+    "section": "Public discussion and open peer review",
+    "text": "Public discussion and open peer review\nPublic discussion is encouraged through article-specific GitHub repositories, where readers may raise questions, challenge interpretations and propose corrections in accordance with our Code of Conduct. Public discussion does not constitute peer review but contributes to the critical examination and improvement of published work.\nFormal peer review may be undertaken for selected non-editorial articles. Reviewers are selected according to their expertise and independence and are expected to disclose relevant conflicts of interest.\nThe assessment considers:\n\nThe intellectual contribution and its relevance.\nThe accuracy, clarity and coherence of the arguments.\nThe adequacy of the supporting evidence.\nThe balanced assessment of previous work.\n\nThese criteria are applied in proportion to the nature and scope of each contribution.\nArticles are designated Open peer reviewed only after independent specialist assessment and completion of the editorial review process. Reviewer identities, signed reports, authors’ responses and editorial decisions are made publicly available, with prior consent from reviewers and identification of the version reviewed.\nWhen the editor is an author of an article or has a relevant conflict of interest, the decision to designate the article as Open peer reviewed must be made by an independent person with appropriate scientific expertise and no relevant conflicts of interest.\nAll other articles are designated Not peer reviewed. Editorials are not subject to peer review but remain open to public discussion.\nSubstantive corrections arising from these discussions are documented and linked to the corresponding public record."
+  },
+  {
     "objectID": "editorial-policy.html#corrections-and-transparency",
     "href": "editorial-policy.html#corrections-and-transparency",
     "title": "Editorial Policy",
@@ -110,6 +117,13 @@
     "title": "Privacy Policy",
     "section": "Correspondence",
     "text": "Correspondence\nCorrespondence is currently received through the editor’s institutional email account. Personal information voluntarily provided through correspondence is used to respond to inquiries and, where necessary, maintain relevant editorial records. It is not used for commercial purposes."
+  },
+  {
+    "objectID": "privacy-policy.html#public-discussion-and-peer-review",
+    "href": "privacy-policy.html#public-discussion-and-peer-review",
+    "title": "Privacy Policy",
+    "section": "Public discussion and peer review",
+    "text": "Public discussion and peer review\nParticipation in public discussions and open peer review takes place through public GitHub repositories. A GitHub account is required to contribute, but not to read public discussions.\nContributions, usernames and voluntarily disclosed identities are publicly accessible and may be indexed or reproduced by third parties.\nParticipants should not disclose confidential information or personal data belonging to others without their consent. Reviewer identities and signed reports are published with prior consent.\nParticipation is subject to the GitHub Privacy Statement. Confidential correspondence may be sent directly to the editor."
   },
   {
     "objectID": "privacy-policy.html#external-resources",
